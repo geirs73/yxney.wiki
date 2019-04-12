@@ -1,2 +1,2 @@
 Q: What is Yxney? 
-A: Etymological answer: "Axe island" in older Norwegian. You find the -ey in islands like Jersey, Guernsey and Orkney. Geological answer: It is a place in Sandefjord, Norway. The outermost tip of a 10km long peninsula named Østerøya (Eastern Island). Practical answer: I think it sounds like a cool name as a prefix for my private projects.
+A: Etymological answer: "Axe island" in older Norwegian. You find the -ey in islands like Jersey, Guernsey and Orkney. Geographical answer: It is a place in Sandefjord, Norway. The outermost tip of a 10km long peninsula named Østerøya (Eastern Island). Practical answer: I think it sounds like a cool name as a prefix for my private projects.
